@@ -433,10 +433,10 @@ def build_user_input(df: pd.DataFrame, feat_cols, cat_cols, num_cols):
                         # Use number_input without strict min/max to allow typing, then clamp via callback
                         data[col] = st.number_input(
                             label,
-                            value=st.session_state[col],
+                            min_value=min_val,
+                            max_value=max_val,
+                            value=med_val,
                             step=step,
-                            key=col,
-                            on_change=validate_input,
                             help=help_text
                         )
 
