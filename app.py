@@ -450,7 +450,7 @@ def build_user_input(df: pd.DataFrame, feat_cols, cat_cols, num_cols):
 # 5. Main Application
 # -----------------------
 def main():
-    st.title("🏥 Medical Insurance Cost Explorer")
+    st.title("🏥 Medical Cost Explorer")
     st.markdown("A unified dashboard for **prediction**, **explanation**, and **fairness analysis** using XGBoost.")
 
     df = load_data()
